@@ -1,0 +1,536 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+
+}
+body{
+     font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+
+}
+.navy{
+    display: flex;
+    justify-content: space-between;
+}
+
+.lin{
+    gap: 30px;
+    display: flex;
+}
+
+.con{
+    display: flex;
+    padding-right: 30px;
+}
+
+.con img{
+    padding-left: 20px;
+}
+
+.in{
+    padding-top: 50px;
+    padding-bottom: 40px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.hm{
+    text-decoration: underline;
+    text-decoration-color: green;
+    text-underline-offset: 5px;
+}
+
+a:hover{
+    transition: 0.2s;
+    color: green;
+}
+h4{
+    color: green;
+    padding-left: 30px;
+    font-family: cursive;
+} 
+
+.side{
+    background-image: url('image 4.png');
+    background-position: center;
+    background-repeat: none;
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+h3{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 20px;
+    /* height: 25vh; */
+    font-size: 50px;
+    text-align: center;
+    /* padding-top: 150px; */
+}
+
+.side p{
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 20px;
+}
+
+.side button{
+    background-color: green;
+    color: white;
+    display: flex;
+    justify-content: center;
+    font-size: 10px;
+    align-items: center;
+    padding: 10px 30px 10px 30px;
+    border-color: rgb(8, 92, 8);
+}
+
+.text{
+    background-color: green;
+    color: white;
+    height: 13vh;
+        text-align: center;
+         display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.text p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    padding-top: 25px;
+    width: 1150px;
+    /* padding-left: 130px; */
+} 
+
+.divy{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-top: 30px;
+    padding-bottom: -30px;
+}
+.txt{
+    display: flex;
+    justify-content: center;
+    gap: 350px;
+    transform: translateY(-80px);
+    color: white;
+    font-size: 20px;
+}
+/* .wasi{
+    display: flex;
+    transform: translateY(-51px);
+    color: white;
+    padding-left: 260px;
+    font-size: 20px;
+} */
+
+
+.hea h3{
+    color: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.may{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-left: 20px;
+}
+
+.eni{
+  display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    width: 88%;
+    /* padding-left: 10px  ; */
+    justify-content: center;
+}
+
+.pp{
+    display: none;
+}
+
+h2{
+    display: flex;
+    justify-content: center;
+    color: green;
+    font-size: 45px;
+    padding-top: 20px;
+}
+.new p{
+    transform: translateY(-120px);
+    /* padding-left: 350px; */
+    color: white;
+    font-size: 20px;
+}
+
+.new{
+    display: flex;
+        padding-top: 30px;
+    gap: 20px;
+}
+.rep{
+    display: flex;
+    justify-content: center;
+    padding-left: 100px;
+} 
+
+.fd{
+    display: flex;
+    justify-content: center;
+    gap: 500px;
+    transform: translateY(-80px);
+    color:white ;
+    font-size: 20px;
+}
+
+.pc{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 30px;
+}
+
+.tms{
+    display: flex;
+    justify-content: center;
+    gap: 400px;
+    transform: translateY(-60px);
+    color: white;
+    font-size: 20px;
+}
+
+.small p{
+    color: green;
+    padding-left: 90px;
+    font-size: 70px;
+    display: flex;
+    justify-content: center;
+}
+.small{
+    display: flex;
+    justify-content: space-between;
+    /* gap: 380px; */
+    padding-top: 50px;
+}
+
+.pn{
+    padding-right: 100px;
+    height: 50vh;
+    padding-top: 20px;
+    width: 35%;
+}
+
+.get{
+    padding-left: 90px;
+        transform: translateY(-60px);
+    font-size: 30px;
+}
+
+.bg{
+    background-image: url('Rectangle 16.png');
+    background-position: center;
+    background-repeat: none;
+    background-size: cover;
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.bg h3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bg h4{
+    display: flex;
+    color: white;
+    /* flex-direction: column; */
+}
+.date{
+    display: flex;
+        gap: 250px;
+
+    /* flex-direction: column; */
+}
+.date p{
+    display: flex;
+    color: white;
+}
+.date h4{
+    display: flex;
+        gap: 250px;
+
+}
+.time{
+    display: flex;
+    color: white;
+    transform: translateX(-310px);
+    gap: 200px;
+    padding-top: 20px;
+}
+.tim{
+    padding-right: 150px;
+}
+.timy{
+    color: white;
+    display: flex;
+    padding-left: 480px;
+        transform: translateY(-20px);
+
+}
+.ten{
+    padding-left: 1140px;
+    color: white;
+    transform: translateY(-40px);
+
+}
+
+
+.divy {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    width: 86%;
+    /* padding-left: 10px  ; */
+    justify-content: center;
+}
+
+.food {
+    display: grid;
+    min-width: 0;
+}
+
+.food img,
+.food p {
+    grid-area: 1 / 1;
+}
+
+.food img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.food p {
+    align-self: end;
+    justify-self: stretch;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    padding: 15px 5px;
+}
+
+   .par {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding-top: 30px;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+.loc{
+    display: flex;
+    gap: 10px;
+    padding-bottom: 10px;
+}
+.call{
+    display: flex;
+    gap: 10px;
+    padding-left: 10px;
+        padding-bottom: 10px;
+
+}
+.en{
+       display: flex;
+    gap: 10px;
+    padding-left: 10px;
+}
+.is {
+    padding-top: 10px;
+
+}
+.ims{
+    padding-top: 10px;
+    gap: 20px;
+    display: flex;
+}
+
+
+@media  screen and  (max-width: 410px){
+    .divy{
+        display: flex;
+                flex-direction: column;
+
+    }
+
+    .may{
+        display: none;
+    }
+
+    .txt{
+        display: none;
+    }
+    .new{
+        display: none;
+    }
+
+    .fd{
+        display: none;
+    }
+    .divy img{
+        display: flex;
+    }
+
+    .sce{
+        color: red;
+    }
+    .txt h2{
+        display: none;
+    }
+
+    .pc{
+        display: none;
+    }
+    h2{
+        display: none;
+    }
+    .lin{
+        display: none;
+    }
+
+    .con{
+        display: none;
+    }
+
+    .navy h4{
+        display: flex;
+    }
+/* 
+    header{
+        display: flex;
+    } */
+
+    section{
+        display: none;
+    }
+
+    .side{
+        display: flex;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        width: 100%;
+        background-image: cover;
+        height: 70vh;
+    }
+
+    .side h3{
+        display: flex;
+        font-size: 40px;
+        /* width: 10px; */
+    }
+
+    .side p{
+        display: flex;
+    }
+
+    .side button{
+        display: flex;
+    }
+    .text{
+        display: flex;
+        font-size: 15px;
+        height: 20vh;
+    }
+    .text p{
+        font-size: 15px;
+        padding-bottom: 20px;
+        /* text-align: center; */
+        line-height: 20px;
+        
+        width: 390px;
+    }
+
+    .hea h3{
+        display: flex;
+        color: green;
+        flex-direction: column;
+    }
+
+    .rec{
+        display: flex;
+    }
+
+    main{
+        display: flex;
+        justify-content: center;
+    }
+
+    .bin{
+        display: flex;
+    }
+
+    .tms{
+        display: none;
+    }
+    .wasi{
+        display: none;
+        /* transform: translateX(-930px); */
+        /* transform: translateY(-10px); */
+        color: red;
+        /* margin-right: 704px; */
+        /* padding-right: 320px; */
+    }
+
+    .sce{
+        display: flex;
+    }
+    .pps p{
+        display: flex;
+        color: blue;
+    }
+    .container{
+        width: 100%;
+    }
+
+    .food img{
+        width: 85%;
+        padding-left: 10px;
+        padding-right: 10px;
+        gap: 5px;
+    }
+}

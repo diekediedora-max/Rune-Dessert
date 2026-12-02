@@ -1,0 +1,275 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+body{
+     font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+
+}
+.navy{
+    display: flex;
+    justify-content: space-between;
+}
+
+.lin{
+    gap: 30px;
+    display: flex;
+    padding-top: 30px;
+}
+
+.con{
+    padding-right: 30px;
+    padding-top: 30px;
+}
+.con img{
+    padding-left: 20px;
+}
+h4{
+    color: green;
+    padding-left: 30px;
+    font-family: cursive;
+} 
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.hm{
+    text-decoration: underline;
+    text-decoration-color: green;
+    text-underline-offset: 5px;
+}
+
+a:hover{
+    transition: 0.2s;
+    color: green;
+}
+h2{
+    color: green;
+    padding-left: 30px;
+    padding-bottom: 30px;
+    padding-top: 20px;
+}
+header h3{
+    color: green;
+    padding-top: 30px;
+    padding-left: 30px;
+}
+header h4{
+      padding-top: 30px;
+    padding-left: 30px;
+    color: black;
+}
+.ins img{
+ width: 31%;
+ height: 50vh;
+}
+.ins{
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    gap: 20px;
+}
+button{
+    background-color: green;
+    color: white;
+    /* padding-top: 10px; */
+    /* padding-bottom: 10px; */
+    padding-left: 35px;
+    padding-right: 35px;
+    margin-top: 20px;
+    height: 40px;
+}
+.k{
+    display: flex;
+    gap: 30px;
+}
+.tm{
+    display: flex;
+    padding-left: 30px;
+    gap: 240px;
+}
+.tms{
+    display: flex;
+        gap: 180px;
+
+}
+.tmr{
+    display: flex;
+            gap: 240px;
+}
+
+.imss img{
+    width: 31%;
+ height: 50vh;
+}
+
+.imss{
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 20px;
+        padding-left: 30px;
+
+    }
+    .sms{
+        flex-direction: column;
+    }
+    .b{
+          display: flex;
+
+    }
+    .sm{
+         display: flex;
+    padding-left: 30px;
+    gap: 190px;
+    }
+    .c{
+          display: flex;
+    padding-left: 30px;
+    gap: 200px;
+
+    }
+ .d{
+   display: flex;
+    padding-left: 30px;
+    gap: 200px;
+
+    }
+ .no{
+   color: black;
+   padding-left: 30px;
+    }
+.app img{
+          width: 31%;
+ height: 50vh;
+ 
+    }
+.app{
+ padding-left: 30px; 
+ gap: 20px;
+ display: flex;  
+}
+.m{
+          display: flex;
+
+    }
+ .h{
+         display: flex;
+    padding-left: 30px;
+    gap: 210px;
+ }
+ .n{
+     display: flex;
+    padding-left: 30px;
+    gap: 140px;
+
+ }
+ .ps{
+     display: flex;
+    padding-left: 30px;
+    gap: 190px;
+
+ }
+.lss img{
+       width: 31%;
+ height: 50vh;
+
+}
+.lss{
+ gap: 20px;
+ padding-left: 30px;
+display: flex;
+}
+.low{
+     display: flex;
+    padding-left: 30px;
+    gap: 240px;
+}
+.s{
+     display: flex;
+    padding-left: 30px;
+    gap: 160px;
+ 
+}
+.high{
+    display: flex;
+}
+.w{
+       display: flex;
+    padding-left: 30px;
+    gap: 200px;
+}
+.ape  img{
+          width: 31%;
+ height: 50vh;
+}
+.ape{
+    padding-left: 30px;
+    gap: 20px;
+    display: flex;
+}
+.mo{
+    padding-left: 30px;
+}
+.rt{
+    display: flex;
+}
+.yt{
+      display: flex;
+    padding-left: 30px;
+    gap: 140px;
+}
+.ii{
+       display: flex;
+    padding-left: 30px;
+    gap: 90px;
+}
+.jk{
+      display: flex;
+    padding-left: 30px;
+    gap: 60px;
+}
+.nb img{
+          width: 31%;
+ height: 50vh;
+}
+.nb{
+    padding-left: 30px;
+    gap: 20px;
+    display: flex;
+}
+.sd{
+    display: flex;
+}
+.ds{
+       display: flex;
+    padding-left: 30px;
+    gap: 180px;
+}
+.mb{
+       display: flex;
+    padding-left: 30px;
+    gap: 125px;
+}
+.iu{
+         display: flex;
+    padding-left: 30px;
+    gap: 250px;
+}
+.bn button{
+    display: flex;
+    gap: 30px;
+    padding-top: 10px;
+    margin-left: 30px;
+}
+.bn img{
+    width: 20px;
+    height: 20px;
+}
+.uc{
+    padding-bottom: 50px;
+}
+.zy{
+    color: green;
+}
